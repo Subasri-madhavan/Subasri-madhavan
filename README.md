@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Subasri%20M&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Software%20Developer%20%7C%20C%23%20%E2%80%A2%20.NET%20WinUI%203%20%E2%80%A2%20React&descAlignY=62&descSize=16" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Software+Development+Intern+%40+Skynetbee+AI;Building+Hospital%2C+Windmill+%26+Jewellery+Systems;React+Front-End+Developer;B.Sc+IT+Student+%40+Bharathiar+University" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=70A5FD&center=true&width=850&lines=Software+Development+Intern+%40+Skynetbee+AI;Building+Hospital%2C+Windmill+%26+Jewellery+Systems;React+Front-End+Developer;B.Sc+IT+Student+%40+Bharathiar+University" alt="Typing SVG" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/subasrimadhavan)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:subadhanu2418@gmail.com)
