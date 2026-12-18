@@ -6,7 +6,7 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/subasrimadhavan)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:subadhanu2418@gmail.com)
-[![Website](https://img.shields.io/badge/Website-000000?style=flat-square&logo=todoist&logoColor=white)](https://subasri.xyz)
+[![Website](https://img.shields.io/badge/Website-000000?style=flat-square&logo=todoist&logoColor=white)](https://subasrii.netlify.app/)
 ![Profile Views](https://komarev.com/ghpvc/?username=Subasri-madhavan&color=70a5fd&style=flat-square)
 
 </div>
